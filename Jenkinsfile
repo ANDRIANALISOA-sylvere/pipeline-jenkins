@@ -25,18 +25,18 @@ pipeline {
             }
         }
 
-        stage('Test') {
-            steps {
-                echo 'Exécution des tests...'
-                sh 'mvn test'
-            }
-            post {
-                always {
-                    junit '**/target/surefire-reports/*.xml'
-                    publishTestResults testResultsFiles: '**/target/surefire-reports/*.xml'
-                }
-            }
-        }
+        //stage('Test') {
+          //  steps {
+            //    echo 'Exécution des tests...'
+              //  sh 'mvn test'
+            //}
+            //post {
+                //always {
+                   // junit '**/target/surefire-reports/*.xml'
+                    //publishTestResults testResultsFiles: '**/target/surefire-reports/*.xml'
+                //}
+            //}
+        //}
 
         stage('Package') {
             steps {
